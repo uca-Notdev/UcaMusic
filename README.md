@@ -52,16 +52,6 @@
 | `_x86_64` | Emulator atau perangkat x86 |
 | `UcaMusic-v….apk` | Universal, kalau ragu |
 
-<h2 align="center"><img src="https://api.iconify.design/line-md/cog-loop.svg?color=%231FCB5A" alt="" width="28"/> Build dari Source</h2>
-
-```bash
-git clone https://github.com/uca-Notdev/UcaMusic.git
-cd UcaMusic
-./gradlew :app:assembleProdRelease
-```
-
-Butuh Android SDK. Untuk rilis bertanda tangan, salin `keystore.properties.example` menjadi `keystore.properties` dan isi dengan kuncimu.
-
 <div align="center">
 
 <sub>© 2026 Uca Notdev. Tidak berafiliasi dengan layanan yang tercantum.</sub>
