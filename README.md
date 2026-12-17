@@ -7,7 +7,7 @@
 <a href="https://github.com/uca-Notdev/UcaMusic/releases/latest"><img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=23&duration=2600&pause=700&color=1FCB5A&center=true&vCenter=true&width=380&lines=Dengarkan.+Rasakan.+Bagikan.;Lirik+yang+ikut+bernyanyi;Poster+dari+musikmu;Replay+perjalanan+musikmu" alt="Uca Music"/></a>
 
 <p>
-<a href="https://github.com/uca-Notdev/UcaMusic/releases/latest"><img src="https://img.shields.io/badge/Versi-1.0.3-1FCB5A?style=for-the-badge" alt="Versi 1.0.3"/></a>
+<a href="https://github.com/uca-Notdev/UcaMusic/releases/latest"><img src="https://img.shields.io/badge/Versi-1.0.3-1FCB5A?style=for-the-badge" alt="Versi 1.0.4"/></a>
 <a href="https://github.com/uca-Notdev/UcaMusic/releases"><img src="https://img.shields.io/github/downloads/uca-Notdev/UcaMusic/total?style=for-the-badge&label=Unduhan&color=1FCB5A&labelColor=0d1117" alt="Unduhan"/></a>
 <a href="https://github.com/uca-Notdev/UcaMusic/stargazers"><img src="https://img.shields.io/github/stars/uca-Notdev/UcaMusic?style=for-the-badge&label=Stars&color=1FCB5A&labelColor=0d1117&logo=github" alt="Stars"/></a>
 </p>
