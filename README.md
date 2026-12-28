@@ -8,8 +8,6 @@
 
 ### Pemutar musik Android gratis dari Indonesia
 
-**Fork dari [BitChord](https://github.com/TeamBitChord/BitChord)**, dikembangkan lagi oleh uca-Notdev
-
 <a href="https://github.com/uca-Notdev/UcaMusic/releases"><img src="https://img.shields.io/github/v/release/uca-Notdev/UcaMusic?style=for-the-badge&labelColor=0d1117&color=1FCB5A&label=Versi" alt="Versi terbaru"/></a>
 <a href="https://github.com/uca-Notdev/UcaMusic/releases"><img src="https://img.shields.io/github/downloads/uca-Notdev/UcaMusic/total?style=for-the-badge&labelColor=0d1117&color=1FCB5A&label=Unduhan" alt="Total unduhan"/></a>
 <a href="https://github.com/uca-Notdev/UcaMusic/stargazers"><img src="https://img.shields.io/github/stars/uca-Notdev/UcaMusic?style=for-the-badge&labelColor=0d1117&color=1FCB5A&label=Stars" alt="Stars"/></a>
